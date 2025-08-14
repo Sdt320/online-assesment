@@ -1,0 +1,9 @@
+{% extends 'shortener/base.html' %}
+{% block content %}
+<div class="text-center mt-5">
+    <h1>Welcome to 🔗 URL Shortener</h1>
+    <p class="lead">Shorten your long URLs in seconds!</p>
+    <a href="{% url 'signup' %}" class="btn btn-success btn-lg me-2">Get Started</a>
+    <a href="{% url 'login' %}" class="btn btn-outline-primary btn-lg">Login</a>
+</div>
+{% endblock %}
